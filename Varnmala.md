@@ -1,3 +1,13 @@
 [Varnmala](https://abcdkbd.com/varnmala)
-- This page have alphabets and their presentation with unicode
+
+This contains basic language letters and their unicode
+
+## Sub Pages
+  - English
+  - Hindi
+  - Barahkhadi
+  - Listen
+  - Write 
+  - Play
+
 
